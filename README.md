@@ -25,7 +25,7 @@ Any user can create a company and post jobs — **no admin role**, only ownershi
 - [Project Status](#project-status)
 - [Author](#author)
 
----
+## 
 
 ## 🌐 Live API & Deployment
 
